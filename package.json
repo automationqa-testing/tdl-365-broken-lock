@@ -1,0 +1,18 @@
+{
+  "name": "wb-ts-vitest1-npm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA fixture for TDL-365: package.json and package-lock.json do not match, so npm ci fails on purpose",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "1.6.1",
+    "left-pad": "1.3.0",
+    "typescript": "5.7.3",
+    "vitest": "1.6.1"
+  }
+}
