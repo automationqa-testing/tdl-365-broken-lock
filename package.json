@@ -4,6 +4,9 @@
   "private": true,
   "description": "QA fixture for TDL-365: package.json and package-lock.json do not match, so npm ci fails on purpose",
   "license": "MIT",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run",
